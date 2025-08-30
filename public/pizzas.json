@@ -1,0 +1,34 @@
+[
+  {
+    "id": "P001",
+    "name": "Napolitana",
+    "desc": "La clásica pizza napolitana con los más frescos ingredientes.",
+    "img": "/images/napolitana.jpg",
+    "ingredients": ["mozzarella", "tomates", "jamón", "orégano"],
+    "price": 5950
+  },
+  {
+    "id": "P002",
+    "name": "Española",
+    "desc": "La deliciosa pizza española con una increíble mezcla de sabores.",
+    "img": "/images/espanola.jpg",
+    "ingredients": ["mozzarella", "gorgonzola", "parmesano", "provolone"],
+    "price": 6950
+  },
+  {
+    "id": "P003",
+    "name": "Pepperoni",
+    "desc": "La pizza de pepperoni para los amantes del picante y el sabor intenso.",
+    "img": "/images/pepperoni.jpg",
+    "ingredients": ["mozzarella", "pepperoni", "orégano"],
+    "price": 6950
+  },
+  {
+    "id": "P004",
+    "name": "4 Quesos",
+    "desc": "Una exquisita pizza para los amantes del queso.",
+    "img": "/images/4-quesos.jpg",
+    "ingredients": ["mozzarella", "gorgonzola", "parmesano", "provolone"],
+    "price": 7950
+  }
+]
